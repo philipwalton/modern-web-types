@@ -1,6 +1,6 @@
 # Gap report
 
-Generated 2026-12-07T17:56:56.215Z from TypeScript-DOM-lib-generator `f7effdf84ec6`.
+Generated 2026-12-14T23:57:59.633Z from TypeScript-DOM-lib-generator `45f02a64c576`.
 
 These are declarations present when the two-engine rule is relaxed to **one** stable engine, but absent from the stock baseline.
 

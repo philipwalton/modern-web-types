@@ -37013,7 +37013,7 @@ interface RTCRtpScriptTransform {
 
 declare var RTCRtpScriptTransform: {
     prototype: RTCRtpScriptTransform;
-    new(workerOrWorkerAndParameters: Worker, options?: any, transfer?: any[]): RTCRtpScriptTransform;
+    new(workerOrWorkerAndParameters: Worker, options?: any, transfer?: Transferable[]): RTCRtpScriptTransform;
 };
 
 /**
